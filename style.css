@@ -1,0 +1,189 @@
+/* --- Global Lofi Base --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Updated Body: Now allows for long galleries and scrolling */
+body {
+    font-family: 'Comfortaa', cursive;
+    min-height: 100vh; 
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Start at the top so we can scroll down */
+    overflow-y: auto;        /* Enables vertical scrolling */
+    overflow-x: hidden;      /* Prevents horizontal shaking */
+    padding: 60px 0;         /* Space for the top and bottom of the gallery */
+    color: white;
+    scroll-behavior: smooth;
+}
+
+/* --- Background & Video --- */
+.video-background {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.video-background iframe {
+    width: 100vw; height: 56.25vw; /* 16:9 ratio */
+    min-height: 100vh; min-width: 177.77vh;
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+body.dashboard-bg {
+    /* Since the image is now in the static folder, we just point there */
+    background-image: url('/static/dashboard.png') !important; 
+    
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4); /* Adjust 0.4 to make it darker or lighter */
+    z-index: -1; /* Keeps it behind your cards but over the photo */
+    pointer-events: none; /* Allows you to still click the cards */
+}
+
+/* --- The Container --- */
+.container {
+    position: relative;
+    z-index: 10;
+    width: 90%;
+    max-width: 1300px;
+    text-align: center;
+}
+
+h1 { 
+    font-size: 3rem; 
+    margin-bottom: 10px; 
+    text-shadow: 0 0 20px rgba(0,0,0,0.8); 
+}
+
+p.subtitle {
+    margin-bottom: 40px;
+    opacity: 0.8;
+    font-size: 1.1rem;
+}
+
+/* --- Netflix Gallery Grid --- */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 30px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* --- The Hover-Expand Card --- */
+.menu-card {
+    position: relative;
+    width: 260px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 20px; /* Reduced slightly to give the image more room */
+    cursor: pointer;
+    transition: all 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+    z-index: 2;
+    overflow: hidden; /* CRITICAL: This keeps the image inside the border when it zooms! */
+    display: flex;    /* Helps align text and image perfectly */
+    flex-direction: column;
+}
+
+/* Card Hover: Lifts the whole card up */
+.menu-card:hover {
+    transform: translateY(-10px); /* Lifts up */
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.4);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.7);
+    z-index: 100;
+}
+
+/* Image Styles: Makes it a perfect square */
+.menu-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1; /* Forces the image to be a Square */
+    object-fit: cover;   /* Crops the image to fill the square (no stretching) */
+    border-radius: 12px; /* Rounds the image corners slightly */
+    margin-bottom: 15px;
+    transition: transform 0.6s ease; /* Smooth zoom timing */
+}
+
+/* Image Zoom: The internal zoom effect */
+.menu-card:hover img {
+    transform: scale(1.1); /* Zooms the image in by 10% */
+}
+
+.menu-card h3 {
+    font-size: 1.2rem;
+    color: #fff;
+    margin-bottom: 5px;
+    text-align: center; /* Centers the title under the image */
+}
+
+/* The Expansion Description */
+.description {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    color: #ffcc99; /* Warm accent color */
+}
+
+.menu-card:hover .description {
+    opacity: 1;
+    max-height: 120px;
+    margin-top: 15px;
+}
+
+/* --- Custom Scrollbar for the 'Vibe' --- */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
+
+/* --- Buttons --- */
+button {
+    padding: 12px 30px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: white;
+    color: black;
+}

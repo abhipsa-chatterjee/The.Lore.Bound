@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The Book Nook | Discovery</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="video-background">
+        <iframe src="https://www.youtube.com/embed/e94hCLHEEsk?autoplay=1&mute=1&controls=0&loop=1&playlist=e94hCLHEEsk&rel=0&showinfo=0&modestbranding=1" frameborder="0"></iframe>
+    </div>
+
+    <div class="quiz-container">
+        <div id="question-box">
+            <h2>Question 1</h2>
+            <p id="question-text">It's a rainy Tuesday afternoon. Where are you sitting?</p>
+            
+            <div class="options">
+                <button class="option-btn" onclick="nextQuestion()">In a window nook with a blanket</button>
+                <button class="option-btn" onclick="nextQuestion()">At a crowded, steaming coffee shop</button>
+                <button class="option-btn" onclick="nextQuestion()">Under a tree in the park (I don't mind the rain)</button>
+                <button class="option-btn" onclick="nextQuestion()">In a silent library basement</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function nextQuestion() {
+            // We'll add real logic here soon! 
+            // For now, let's just show a "Thank you"
+            document.getElementById('question-box').innerHTML = "<h2>Processing your soul...</h2><p>Finding the perfect book for your vibe.</p>";
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Book Nook | Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="video-background">
+        <iframe 
+            src="https://www.youtube.com/embed/e94hCLHEEsk?autoplay=1&mute=1&controls=0&loop=1&playlist=e94hCLHEEsk&rel=0&showinfo=0&modestbranding=1&iv_load_policy=3" 
+            frameborder="0" allow="autoplay; encrypted-media">
+        </iframe>
+    </div>
+
+    <div class="overlay"></div>
+
+    <div class="login-container">
+        <h1>The Book Nook</h1>
+        <p>Your introspective reading journey starts here.</p>
+        
+        <form action="/login" method="POST">
+            <input type="text" placeholder="Username" name="username" required>
+            <input type="password" placeholder="Password" name="password" required>
+            <button type="submit">Step Inside</button>
+        </form>
+    </div>
+
+</body>
+</html>

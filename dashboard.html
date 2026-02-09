@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Book Nook | Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+
+    <style>
+        .dashboard-bg {
+            background-image: url('/static/dashboard.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            margin: 0; /* Good practice to remove default body margin */
+            min-height: 100vh; /* Ensures bg covers full height even if content is short */
+        }
+    </style>
+</head>
+<body class="dashboard-bg">
+
+    <div class="overlay"></div>
+
+    <div class="container">
+        <h1>Welcome, Traveler</h1>
+        <p class="subtitle">Choose your path. Each card holds a piece of your story.</p>
+
+    <div style="text-align: center; margin: 40px 0;">
+    <button class="universe-portal-btn" onclick="location.href='/universes'">
+        ✨ EXPLORE THE UNIVERSES ✨
+    </button>
+</div>
+
+<style>
+    .universe-portal-btn {
+        background: linear-gradient(45deg, #4b0082, #ff00ff);
+        color: white;
+        padding: 20px 40px;
+        font-size: 1.5rem;
+        border: 2px solid #fff;
+        border-radius: 50px;
+        cursor: pointer;
+        font-family: 'Comfortaa', cursive;
+        box-shadow: 0 0 20px rgba(255, 0, 255, 0.6);
+        transition: all 0.3s ease;
+        letter-spacing: 2px;
+    }
+
+    .universe-portal-btn:hover {
+        transform: scale(1.1) translateY(-5px);
+        box-shadow: 0 0 40px rgba(255, 0, 255, 0.9);
+        background: linear-gradient(45deg, #ff00ff, #4b0082);
+    }
+</style>
+
+        <div class="menu-grid">
+            <div class="menu-card" onclick="location.href='/quiz'">
+                <img src="/static/Fantasy.png" alt="Book">
+                <h3>The Ancient Tome</h3>
+                <div class="description">A story that has been waiting for centuries to be read by you. Uncover your fated book.</div>
+            </div>
+
+            <div class="menu-card" onclick="location.href='/Soulmate-Quiz/'">
+                <img src="/static/Heart.png" alt="Heart">
+                <h3>The Eternal Bond</h3>
+                <div class="description">Whose thread is tied to yours? Find the legendary soul destined to find you across lifetimes.</div>
+            </div>
+
+            <div class="menu-card" onclick="location.href='/Familiar-Quiz/'">
+    <img src="/static/Dragon.png" alt="Familiar">
+    <h3>The Familiar's Shadow</h3>
+    <div class="description">Not just a pet, but a piece of your soul. Which creature walks between worlds by your side?</div>
+</div>
+
+            <div class="menu-card" onclick="location.href='/Brother-Quiz/'">
+                <img src="/static/Friend.png" alt="Friend">
+                <h3>Your Anchor</h3>
+                <div class="description">Every hero needs an anchor to hold the line. Discover your ultimate torchbearer.</div>
+            </div>
+
+            <div class="menu-card" onclick="location.href='/stars'">
+                <img src="/static/stars.png" alt="Stars">
+                <h3>Celestial Guide</h3>
+                <div class="description">Which ancient constellation was shining the night your destiny was written?</div>
+            </div>
+
+            <div class="menu-card" onclick="location.href='/grave'">
+                <img src="/static/grave.png" alt="Grave">
+                <h3>The Last Word</h3>
+                <div class="description">When the story ends, what truth will be carved into your headstone for eternity?</div>
+            </div>
+
+            <div class="menu-card" onclick="location.href='/Rival-Quiz/'">
+    <img src="/static/sword.png" alt="Familiar">
+    <h3>The Rival</h3>
+    <div class="description">"Iron sharpens iron, and silence demands a witness. Who is the friction that keeps you sharp, and the sanctuary that keeps you sane?"</div>
+</div>
+
+            <div class="menu-card" onclick="location.href='/betrayal'">
+                <img src="/static/dagger.png" alt="Betrayal">
+                <h3>The Hidden Dagger</h3>
+                <div class="description">Trust is a fragile thing. Discover who will be the one to eventually break your heart.</div>
+            </div>
+
+            <div class="menu-card" onclick="location.href='/parent'">
+                <img src="/static/crown.png" alt="Parent">
+                <h3>The Bloodline</h3>
+                <div class="description">Whose legacy do you carry? Find out which fictional icon raised you.</div>
+            </div>
+
+            <div class="menu-card" onclick="location.href='/weapon'">
+                <img src="/static/weapon.png" alt="Weapon">
+                <h3>The Chosen Blade</h3>
+                <div class="description">In the world of steel, the weapon chooses the master. Which one calls to you?</div>
+            </div>
+
+            <div class="menu-card" onclick="location.href='/savior'">
+                <img src="/static/shield.png" alt="Savior">
+                <h3>The Final Shield</h3>
+                <div class="description">When all hope is lost in the final battle, who pulls you from the wreckage?</div>
+            </div>
+
+            <div class="menu-card" onclick="location.href='/style'">
+                <img src="/static/fire.png" alt="Style">
+                <h3>Signature Strike</h3>
+                <div class="description">Are you a shadow in the night or a storm on the battlefield? Find your art of war.</div>
+            </div>
+
+            <div class="menu-card" onclick="location.href='/origin'">
+                <img src="/static/mask.png" alt="Origin">
+                <h3>The Turning Point</h3>
+                <div class="description">No one starts as a monster. What was the moment that pushed you into the dark?</div>
+            </div>
+
+            <div class="menu-card" onclick="location.href='/genre'">
+                <img src="/static/ink.png" alt="Genre">
+                <h3>The Written Path</h3>
+                <div class="description">Are you a tragedy, a high-fantasy epic, or a gritty noir mystery?</div>
+            </div>
+
+            <div class="menu-card" onclick="location.href='/role'">
+                <img src="/static/scroll.png" alt="Role">
+                <h3>The Archetype</h3>
+                <div class="description">The Hero, the Mentor, or the Wildcard? Find your true place in the narrative.</div>
+            </div>
+
+            <div class="menu-card" onclick="location.href='/villain-love'">
+                <img src="/static/rose.png" alt="Villain Love">
+                <h3>Forbidden Flame</h3>
+                <div class="description">Even the darkest hearts have a weakness. Which villain has a soft spot for you?</div>
+            </div>
+
+            <div class="menu-card" onclick="location.href='/homeworld'">
+                <img src="/static/map.png" alt="World">
+                <h3>The True Home</h3>
+                <div class="description">You were born here, but your soul belongs in another realm entirely. Find it.</div>
+            </div>
+        </div>
+        <button onclick="location.href='/'" style="margin: 60px 0;">Logout</button>
+    </div>
+
+    <button id="scrollTopBtn" onclick="window.scrollTo(0, 0);" 
+        style="display: none; position: fixed; bottom: 20px; right: 20px; z-index: 99; border-radius: 50%; width: 50px; height: 50px; cursor: pointer; background: rgba(255,255,255,0.2); border: 1px solid white; color: white;">
+        ↑
+    </button>
+
+    <script>
+        window.onscroll = function() {
+            const btn = document.getElementById("scrollTopBtn");
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                btn.style.display = "block";
+            } else {
+                btn.style.display = "none";
+            }
+        };
+    </script>
+</body>
+</html>
